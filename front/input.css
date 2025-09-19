@@ -1,0 +1,73 @@
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: 200ms ease-in-out;
+    border: 1px solid black;
+    border-radius: 10px;
+    z-index: 1000;
+    background-color: white;
+    width: 400px;
+    max-width: 70%;
+    opacity: 0;
+}
+
+.modal.active {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.header-modal {
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.header-modal .title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.header-modal .btn-close {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.header-modal .btn-close:hover {
+    position: relative;
+    left: 10px;
+    background-color: tomato;
+    border-radius: 10px;
+    height: 30px;
+    width: 30px;
+    color: white;
+}
+
+.body-modal {
+    padding: 10px 15px;
+}
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 200ms ease-in-out;
+    z-index: 900;
+}
+
+#overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
